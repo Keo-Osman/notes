@@ -40,7 +40,7 @@ tags:
 8. [[Leibnitz's Theorem and Nth Derivatives]]  
 9. [[L'Hopitals Rule]]
 10. [[Series]]  
-	1. [[Series Approximations]]  
+	1. [[Taylor Series]]  
 11. [[Volumes of Revolution]]
 # Combinatorics
 1. [[Graphs]]

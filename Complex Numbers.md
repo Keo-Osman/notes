@@ -56,7 +56,7 @@ $$
 Every complex number can be written in the form $re^{ i\theta }$ where $r=|z|, \ \theta=\operatorname{arg}z$. Complex exponentiation is defined using the Taylor series of $e^{x}$ as it only contains integer powers of $x$ which can be extended for complex inputs $z$. 
 ### Derivation
 **Rigorous proof**
-Using the [[Series Approximations#Taylor Series|Taylor Series]]
+Using the [[Taylor Series#Taylor Series|Taylor Series]]
 $$
 \begin{aligned}
 e^{ i\theta} & =1+\mathrm{i}\theta+\frac{(\mathrm{i}\theta)^{2}}{2!}+\frac{(\mathrm{i}\theta)^{3}}{3!}+\frac{(\mathrm{i}\theta)^{4}}{4!}+\frac{(\mathrm{i}\theta)^{5}}{5!}+\frac{(\mathrm{i}\theta)^{6}}{6!}+\ldots \\
