@@ -16,10 +16,21 @@ $$
 \cosh(ix)=\cos x\quad\sinh (ix)=i\sin x
 $$
 Like the trig functions we define 4 other functions as follows
-1. $\displaystyle\tanh(x) \equiv \frac{\sinh(x)}{\cosh(x)} = \frac{e^{2x} - 1}{e^{2x} + 1}$
-2. $\displaystyle\operatorname{cosech}(x) \equiv \frac{1}{\sinh(x)} = \frac{2}{e^x - e^{-x}}$
-3. $\displaystyle \operatorname{sech} \equiv \frac{1}{\cosh(x)} = \frac{2}{e^x + e^{-x}}$
-4. $\displaystyle\coth(x) \equiv \frac{1}{\tanh(x)} = \frac{\cosh(x)}{\sinh(x)} = \frac{e^{2x} + 1}{e^{2x} - 1}$
+$$
+\tanh(x) \equiv \frac{\sinh(x)}{\cosh(x)} = \frac{e^{2x} - 1}{e^{2x} + 1}
+$$
+
+$$
+\operatorname{cosech}(x) \equiv \frac{1}{\sinh(x)} = \frac{2}{e^x - e^{-x}}
+$$
+
+$$
+\operatorname{sech} \equiv \frac{1}{\cosh(x)} = \frac{2}{e^x + e^{-x}}
+$$
+
+$$
+\coth(x) \equiv \frac{1}{\tanh(x)} = \frac{\cosh(x)}{\sinh(x)} = \frac{e^{2x} + 1}{e^{2x} - 1}
+$$
 ***
 # Inverse Hyperbolic Functions
 | Hyperbolic function      | Inverse                                         | Natural Log Form                                                              |

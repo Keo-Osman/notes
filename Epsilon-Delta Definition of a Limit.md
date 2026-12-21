@@ -32,7 +32,6 @@ $$
 # Infinite Limit
 **Positive Infinity**
 $$\lim_{x \to a} f(x) = \infty \Leftrightarrow \forall M > 0, \exists \delta > 0 \text{ s.t. } 0 < |x-a| < \delta \Rightarrow f(x) > M$$
-*(If a limit tends to infinity, it does not exist; $\infty$ is not a number)*
 
 **Negative Infinity**
 $$\lim_{x \to a} f(x) = -\infty \Leftrightarrow \forall N < 0, \exists \delta > 0 \text{ s.t. } 0 < |x-a| < \delta \Rightarrow f(x) < N$$

@@ -73,9 +73,26 @@ Considering $e^{ix}$ we get that's it derivative is $ie^{ix}$ meaning it's veloc
 ### Properties
 We can also *split* the power into multiplication similar to real exponentiation as $e^{a+bi}=e^{a}\cdot e^{bi}$.
 **Proof**
-1. Using Taylor series we get $e^{ a+bi }=1+(a+bi)+ \frac{(a+bi)^{2}}{2!}+\cdots$ as well as $e^{a}\cdot e^{bi}=\left( 1+a+\frac{a^{2}}{2!}+\cdots \right)\left( 1+bi+\frac{(bi)^{2}}{2!}+\cdots \right)$. We can prove they are equivalent by comparing coefficients.
-2. For $a^{x}b^{y}$ in $e^{a+bi}$ we can only get these terms from the expansion of $(a+bi)^{x+y}$ which itself also has a coefficient of $\frac{1}{(x+y)!}$. The coefficient from the expansion is  $(i)^{y}\cdot \binom{x+y}{y}$ - *the $i^{y}$ comes from the $(bi)^{y}$*. Putting them together we get $\displaystyle i^{y}\frac{\binom{x+y}{y}}{(x+y)!}= \frac{i^{y}}{x!y!}$.
-3. With $e^{a}\cdot e^{bi}$ we can only get $a^{x}b^{y}$ by picking the $a^{x}$ term and the $b^{y}$ term in the expansion. The $a^{x}$ has a coefficient of $\frac{1}{x!}$ and the $b^{y}$ has a coefficient of $\displaystyle \frac{i^{y}}{y!}$ which when multiplied gives the same coefficient of $\displaystyle \frac{i^{y}}{x!y!}$ since every term has the same coefficient they are equal $\quad \square.$
+
+Using [[Taylor Series]], for the LHS
+$$
+e^{ a+bi }=1+(a+bi)+ \frac{(a+bi)^{2}}{2!}+\cdots
+$$
+And for the RHS we get
+$$
+e^{a}\cdot e^{bi}=\left( 1+a+\frac{a^{2}}{2!}+\cdots \right)\left( 1+bi+\frac{(bi)^{2}}{2!}+\cdots \right)
+$$
+We can prove they are equivalent by comparing coefficients.
+
+For $a^{x}b^{y}$ in $e^{a+bi}$ we can only get these terms from the expansion of $(a+bi)^{x+y}$ which itself also has a coefficient of $\frac{1}{(x+y)!}$. The coefficient from the expansion is  $i^{y}\binom{x+y}{y}$. 
+Putting them together we get 
+$$
+i^{y}\frac{\binom{x+y}{y}}{(x+y)!}= \frac{i^{y}}{x!y!}
+$$
+
+
+With $e^{a}\cdot e^{bi}$ we can only get $a^{x}b^{y}$ by picking the $a^{x}$ term and the $b^{y}$ term in the expansion. The $a^{x}$ has a coefficient of $\frac{1}{x!}$ and the $b^{y}$ has a coefficient of $\displaystyle \frac{i^{y}}{y!}$ which when multiplied gives the same coefficient of $\displaystyle \frac{i^{y}}{x!y!}$ since every term has the same coefficient they are equal $\quad \square.$
+
 
 Following this we can easily see that $e^{z+w}=e^{z}\cdot e^{w}$
 **Proof**
