@@ -25,10 +25,5 @@ For axiom 3 it makes sense that the distance between a point and itself is 0. Th
 For axiom 4 this is what enforces the idea that the metric is actually a *distance*. Without it the idea of *closeness* starts to break down.
 
 ***
-# Open and Closed Sets
-Under a metric space $(M, d)$ a set $U \subseteq M$ is said to be ***open*** *iff*
-$$
-\forall x \in M,  \exists \varepsilon \text{ s.t } d(x, y) < \varepsilon \implies y \in M
-$$
-This effectively means that the set does not contain any boundary points.
-...
+
+
