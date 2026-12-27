@@ -23,7 +23,3 @@ The reasons for asserting axioms 1 and 2 are fairly obvious, distance is always 
 For axiom 3 it makes sense that the distance between a point and itself is 0. The reason we assert positivity is that we lose structure if distinct points have zero distance and points become indistinguishable. Without axiom 3 a series could converge to multiple distinct points and it becomes impossible to construct open sets containing some points but not others.
 
 For axiom 4 this is what enforces the idea that the metric is actually a *distance*. Without it the idea of *closeness* starts to break down.
-
-***
-
-
