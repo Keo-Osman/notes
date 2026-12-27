@@ -1,3 +1,7 @@
+---
+tags:
+  - Maths
+---
 # Idea
 The idea behind big O notation is to compare *growth rates* and *asymptotic* behaviour of [[Functions]]. This is done by comparing the behaviour of one function to another often the comparison function will be much simpler than the original.
 

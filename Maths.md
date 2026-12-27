@@ -39,9 +39,10 @@ tags:
 	2. [[Simpson's Rule for Approximating Integrals]]
 8. [[Leibnitz's Theorem and Nth Derivatives]]  
 9. [[L'Hopitals Rule]]
-10. [[Series]]  
+10. [[Metric Space]]
+11. [[Series]]  
 	1. [[Taylor Series]]  
-11. [[Volumes of Revolution]]
+12. [[Volumes of Revolution]]
 # Combinatorics
 1. [[Graphs]]
 2. [[Recurrence Relations]]
@@ -79,3 +80,6 @@ tags:
 	1. [[Poisson Distribution]]
 4. [[Multiple Continuous Random Variables]]
 5. [[Single Continuous Random Variable]]
+
+# Misc.
+1. [[Big O Notation]]

@@ -1,3 +1,7 @@
+---
+tags:
+  - Maths
+---
 This guide isn't complete yet I will keep updating it adding new information about the other filters/techniques and maybe expand on what I've already done but for now this should be enough to get you up to understanding the problem and the Kalman filter (KF) in the linear all gaussian case as well as ensemble Kalman filter (EnKF).
 
 ***
