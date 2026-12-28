@@ -21,25 +21,19 @@ $$
 ## Arbitrary Unions
 **Theorem**
 The union of any number of open sets (finite or infinite) is itself open.
+Let $A_{i} \subseteq M$ be open $\forall i \in I$. Then $\bigcup_{i \in I} A_{i}$ is open
 
 **Proof**:
-Let $A_{1},A_{2},\dots ,A_{n}$ be open sets. We aim to prove that $\bigcup_{i=1}^{n} A_{i}$ is open. We will first prove that the union of two open sets is open.
-
-Let $X, Y$ be open then we want to prove that $X \cup Y$ is open. For any element $a \in X \cup Y$ we have must either $a \in X$ and/or $a \in Y$. 
-
-If $a \in X$ then by definition there exits $\varepsilon_{a}$ s.t $d(a, b) < \varepsilon_{a} \implies b \in X$ since $X \subseteq (X \cup Y)$ we must have $b \in X \cup Y$.
-We can make the same argument for any $a \in Y$. Therefore we have for every element $a \in X \cup Y$ there exists, $\varepsilon \text{ s.t } d(a, b) < \varepsilon \implies b \in X \cup Y$ which is precisely the definition of an open set
-
-For any collection of sets $\{A_{k}\}$ we can prove that $\bigcap_{i=1}^{n} A_{i}$ is open by repeatedly applying our result with two open sets e.g. $A_{1} \cup A_{2}$ is open so $(A_{1} \cup A_{2}) \cup A_{3}$ is open and so on off to infinity $\quad \square$.
+For any $x \in \bigcup_{i \in I} A_{i}$, by definition of the union, $\exists j \in I$ such that $x \in A_{j}$. 
+Since $A_{j}$ is open $\exists\varepsilon > 0$ such that $B(x, \varepsilon) \subseteq A_{j}$ and by properties of the union $A_{j} \subseteq \bigcup_{i \in I} A_{i}$ hence $B(x, \varepsilon) \subseteq \bigcup_{i \in I} A_{i}$ which is our definition of open $\quad \square$.
 
 ## Finite Intersections
 **Theorem**
-The union of any finite number of open sets is itself open.
+The intersection of any finite number of open sets is itself open.
+Let $\{A_{k}\}$ be a collection of $N \in \mathbb{N}$ open sets, then $\bigcap_{i = 1}^{N}A_{i}$ is open.
 
 **Proof**
-Let $\{A_{k}\}$ be a collection of open sets we aim to prove that with $N < \infty$, the set $A := \bigcap_{k = 1}^{N}A_{k}$ is open.
-
-Let $x \in \bigcap_{k = 1}^{N}A_{k}$ then we must have that $x$ is in all the sets that is $x \in A_{i}$ for all $i = 1, 2, \dots, n$. Since each $A_{i}$ is open every single one of the must have some $\varepsilon_{i} > 0 \text{ s.t } B(x, \varepsilon_{i}) \subseteq A_{i}$. 
+Let $x \in \bigcap_{i = 1}^{N}A_{i}$ then we must have that $x$ is in all the sets that is $x \in A_{i}$ for all $i = 1, 2, \dots, n$. Since each $A_{i}$ is open every single one of the must have some $\varepsilon_{i} > 0 \text{ s.t } B(x, \varepsilon_{i}) \subseteq A_{i}$. 
 
 Therefore we have finitely many balls centred at $x$. Then we take the minimum of these
 $$
@@ -51,7 +45,7 @@ B(x, \varepsilon) \subseteq B(x, \varepsilon_{i}) \subseteq A_{i}
 $$
 Consequently 
 $$
-B(x, \varepsilon) \subseteq \bigcap_{k = 1}^{N}A_{k} = A
+B(x, \varepsilon) \subseteq \bigcap_{i = 1}^{N}A_{i}
 $$
 So we have shown that 
 $$

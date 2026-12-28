@@ -76,6 +76,11 @@ tags:
 15. [[Prime Counting Function]]
 16. [[Sum of Divisors]]
 17. [[Wilson's Theorem]]
+
+# Foundations Logic and Set Theory
+1. [[Closed Set]]
+2. [[DeMorgan's Laws]]
+3. [[Open Set]]
 # Statistics
 1. [[Bayesian Data Assimilation Guide]]
 2. [[Bayes' Theorem]]
