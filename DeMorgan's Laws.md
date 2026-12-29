@@ -1,3 +1,7 @@
+---
+tags:
+  - Maths
+---
 # Complement of Intersection
 Loosely this law states that *"An element is not in the intersection if it is missing from at least one of the sets"*.
 

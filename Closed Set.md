@@ -3,11 +3,12 @@ tags:
   - Maths
 aliases:
   - Closed
+  - Closed Sets
 ---
 # Definition
-Under a [[Metric Space]] $(M, d)$ a set $U \subseteq M$ is said to be ***closed*** *iff* it's complement $M\setminus U$ is [[Open Set|Open]].
+Under a [[Metric Space]] $(M, d)$ a set $U \subseteq M$ is said to be ***closed*** *iff* it's complement $M\setminus U$ is [[Open Set|Open]]. The idea is that a closed set contains *some* of it's [[Boundary Point|Boundary Points]].
 
-The idea is that a closed set contains *some* of it's boundary points.
+Similarly, under a [[Topological Space]] $(X, \tau)$ a set $U \subseteq X$ is said to be closed simply *iff* $X \setminus U$ is open under $\tau$.
 ***
 # Key Properties
 ## Arbitrary Intersections
@@ -29,3 +30,4 @@ Let $\{ A_{k} \}$ be a collection of $N$ closed sets. Then $\bigcup_{i = 1}^{N} 
 $\bigcup_{i = 1}^{N} A_{i}$ is closed *iff* its complement $M \setminus \bigcup_{i = 1}^{N} A_{i}$ is open.
 
 Applying [[DeMorgan's Laws]], $M \setminus \bigcup_{i = 1}^{N} A_{i} = \bigcap_{i = 1}^{N} M \setminus A_{i}$. Since every $A_{i}$ is closed, their complements $M \setminus A_{i}$ are open meaning we have a [[Open Set#Finite Intersections| Finite Intersection of Open Sets]] which we know is open $\quad \square$.
+

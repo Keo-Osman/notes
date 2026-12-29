@@ -3,19 +3,22 @@ tags:
   - Maths
 aliases:
   - Open
+  - Open Sets
 ---
 # Defintition
 Under a [[Metric Space]] $(M, d)$ a set $U \subseteq M$ is said to be ***open*** *iff*
 $$
 \forall x \in U,  \exists \varepsilon > 0 \text{ s.t } d(x, y) < \varepsilon \implies y \in U
 $$
-This effectively means that the set does not contain **any** boundary points. The idea is that for any point in the set you can construct a *"ball"* with small enough radius centred at that point such that the ball is entirely contained in $M$.
+This effectively means that the set does not contain **any** [[Boundary Point|Boundary Points]]. The idea is that for any point in the set you can construct a *"ball"* with small enough radius centred at that point such that the ball is entirely contained in $M$.
 
 We can make an equivalent definition using an [[Ball#Open Ball |Open Ball]].
 Under a metric space $(M, d)$ a set $U \subseteq M$ is said to be ***open*** *iff*
 $$
 \forall x \in U, \exists \varepsilon > 0 \text{ s.t } B(x, \varepsilon) \subseteq U
 $$
+
+Under a [[Topological Space]] $(X, \tau)$ a set $U \subseteq X$ is said to be open simply *iff* $U \in \tau$.
 ***
 # Key Properties
 ## Arbitrary Unions

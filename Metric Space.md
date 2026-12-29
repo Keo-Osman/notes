@@ -7,7 +7,9 @@ aliases:
 # Definition
 A metric space serves to abstract the idea of distance.
 
-Formally it is a set with a notion of distance denoted $(M, d)$ where $M$ is some set *(with elements of $M$ being called points)* and $d: M \times M \to \mathbb{R}_{\geq 0}$ is the distance function often called the **metric**. The distance function must obey the following four axioms:
+Formally it is a set with a notion of distance denoted $(M, d)$ where $M$ is some set *(with elements of $M$ being called points)* and $d: M \times M \to \mathbb{R}_{\geq 0}$ is the distance function often called the **metric**. *Often the set $X$ is used giving $(X, d)$*.
+
+The distance function must obey the following four axioms:
 1. Non-Negativity. $M, d(x, y) \geq 0$
 2. Symmetry. $d(x, y) = d(y, x)$
 3. Identity. $d(x, y) = 0 \iff x = y$.
