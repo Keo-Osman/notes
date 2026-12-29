@@ -24,7 +24,7 @@ Applying [[DeMorgan's Laws]], $M \setminus \bigcap_{i \in I} A_{i} = \bigcup_{i 
 ## Finite Unions
 **Theorem**
 The union of any finite number of closed sets is itself closed.
-Let $\{ A_{k} \}$ be a collection of $N$ closed sets. Then $\bigcup_{i = 1}^{N} A_{i}$ is closed. 
+Let $A_{1},A_{2},\dots ,A_{N}$ be a collection of $N$ closed sets. Then $\bigcup_{i = 1}^{N} A_{i}$ is closed. 
 
 **Proof**
 $\bigcup_{i = 1}^{N} A_{i}$ is closed *iff* its complement $M \setminus \bigcup_{i = 1}^{N} A_{i}$ is open.

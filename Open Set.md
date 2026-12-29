@@ -33,7 +33,7 @@ Since $A_{j}$ is open $\exists\varepsilon > 0$ such that $B(x, \varepsilon) \sub
 ## Finite Intersections
 **Theorem**
 The intersection of any finite number of open sets is itself open.
-Let $\{A_{k}\}$ be a collection of $N \in \mathbb{N}$ open sets, then $\bigcap_{i = 1}^{N}A_{i}$ is open.
+Let $A_{1},A_{2},\dots ,A_{N}$ be a collection of $N \in \mathbb{N}$ open sets, then $\bigcap_{i = 1}^{N}A_{i}$ is open.
 
 **Proof**
 Let $x \in \bigcap_{i = 1}^{N}A_{i}$ then we must have that $x$ is in all the sets that is $x \in A_{i}$ for all $i = 1, 2, \dots, n$. Since each $A_{i}$ is open every single one of the must have some $\varepsilon_{i} > 0 \text{ s.t } B(x, \varepsilon_{i}) \subseteq A_{i}$. 
