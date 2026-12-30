@@ -3,7 +3,7 @@ tags:
   - maths
 ---
 # Algebra (Abstract)
-1. [[Groups]]
+1. [[Group]]
 # Algebra (Elementary)
 1. **[[Functions]]**
 	1. [[Concavity]]

@@ -1,6 +1,8 @@
 ---
 tags:
   - maths/abstract-algebra
+aliases:
+  - Groups
 ---
 # Axioms of Groups
 A Group is a set together with a binary operation denoted by $(G, *)$ where $G$ is a set and $*$ is a binary operation. (Conventionally the operation is called multiplication even though it may not be standard multiplication).
@@ -115,6 +117,10 @@ If $G \cong H$ with identity elements $e_G$, $e_H$ and $f: G \rightarrow H$ is a
 6. If $G$ has $k$ subgroups of order $n$, $H$ has $k$ subgroups of order $n$
 7. $J \subseteq G \Rightarrow \exists L \subseteq H$ such that $J \cong L$
 ***
+# Abelian Group
+A group is called ***Abelian*** if it's operation $*$ is commutative.
+***
+
 # Types of Groups
 ## [[Modular Arithmetic]] Groups
 You can use modular arithmetic to define a finite group of integers.

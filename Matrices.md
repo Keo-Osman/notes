@@ -46,7 +46,7 @@ $$
 0 & 0 & 1 \\
 \end{pmatrix}
 $$
-It has the unique property that $AI = IA = A$ for all matrices. This makes it the [[Groups#Axioms of Groups|Identity Element]] of a [[Groups|Group]] of matrices under the operation of multiplication hence the name
+It has the unique property that $AI = IA = A$ for all matrices. This makes it the [[Group#Axioms of Groups|Identity Element]] of a [[Group]] of matrices under the operation of multiplication hence the name
 
 ***
 # Transpose
