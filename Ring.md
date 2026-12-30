@@ -53,7 +53,7 @@ $$
 ab = ac \centernot\implies b = c
 $$
 That is we can have zero divisors e.g. $a, b \in R\setminus \{ 0 \}$ and $ab = 0$. A nice example is $\mathbb{Z}_{12}$ where $3 \cdot 4 = 0$.
-This also applies to the identity meaning $ab = b \centernot\implies a = 1$. An example being in $\mathbb{Z}_{12}$ where $5 \cdot 3 = 3$. To prove an element is identity we must prove that $ab = b, \ \forall b \in R$ not just one element. 
+This also applies to the identity meaning $ab = b \centernot\implies a = 1$. An example being in $\mathbb{Z}_{12}$ where $5 \cdot 3 = 3$. To prove an element is identity we must prove that $ab = b = ba, \ \forall b \in R$ not just one element. 
 ***
 # Direct Sum
 The ***direct sum*** of two rings $R, S$, denoted as $R \oplus S$, is the [[Cartesian Product]] $R \times S$ with the operations of addition and multiplication defined component wise as 
