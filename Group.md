@@ -19,9 +19,11 @@ A Group has to satisfy the following 4 axioms (*some corollaries included)*
 	2. Identity is unique.
 
 *Note that commutativity is not required*
-## Corollary Proofs
-The following properties are a direct result of the axioms and are sometimes included in the definition but do not have to be.
-**Proof** $(3.1)$
+## Basic Group Properties
+The following properties are simple results of the axioms and are fundamental properties of groups and are sometimes included in the definition but do not have to be.
+##### Theorem - Inverses are Commutative
+Inverses are commutative $\forall a \in G$ we have $a * a^{-1} = a^{-1}*a=e$
+###### Proof
 Consider the product $a^{-1}*a*a^{-1}$ 
 $$
 a^{-1}*(a*a^{-1}) = a^{-1}*e = a^{-1} 
@@ -36,25 +38,33 @@ a^{-1}*a &= e
 \end{align}
 
 $$
-**Proof** $(4.1)$
-1. Consider $a*a^{-1}*a$.
-2. $a*a^{-1}*a=(a*a^{-1})*a=e*a$. Using $(2)$ and $(3)$
-3. $a*a^{-1}*a=a*(a^{-1}*a)=a*e$. Using $(2)$ and $(3.1)$
-4. Hence $a*e=e*a=e \quad \square$
+##### Theorem - The Identity is Commutative
+Identity is commutative $\forall a \in G$ we have $a* e = e*a=a$
+###### Proof
+Consider $a*a^{-1}*a=(a*a^{-1})*a=e*a$ (*using $(2)$ and $(3)$*). 
+Then consider the same product but associating differently $a*a^{-1}*a=a*(a^{-1}*a)=a*e$ (*using $(2)$ and $(3.1)$*) Hence $a*e=e*a=e \quad \square$
 
-**Proof** $(3.2)$
-1. Assume that that exists two distinct inverses of $a$ such that $a*a^{-1}=a*a'=e$
-2. Then $a*a^{-1}=a*a'\implies(a^{-1}*a)*a^{-1}=(a^{-1}*a)*a'\implies e*a^{-1}=e*a'\implies a^{-1}=a' \quad \square$ 
+##### Theorem - The Inverse are Unique
+For any element $a \in G$ there is a unique element $a^{-1}$.
+###### Proof
+Assume that that exists two distinct inverses of $a$ noted as $a^{-1}$ and $a'$ respectively.
+Then we must have $a*a^{-1}=a*a'=e$. Multiplying by $a^{-1}$ on the left $a*a^{-1}=a*a'\implies(a^{-1}*a)*a^{-1}=(a^{-1}*a)*a'\implies e*a^{-1}=e*a'\implies a^{-1}=a' \quad \square$ 
 
-**Proof** $(4.2)$
-1. Assume that there exists two distinct identity elements such that $a*e=a*e'=a$
-2. Then $a*e=a*e'\implies (a^{-1}*a)*e=(a^{-1}*a)*e'\implies e*e=e*e'\implies e=e' \quad \square$
+##### Theorem - The Identity is Unique
+There is only one element $e \in G$ such that $a * e = e * a = a$, $\forall a \in G$. 
+###### Proof
+Assume that there exists two distinct identity elements such that $a*e=a*e'=a$. 
+Then $a*e=a*e'\implies (a^{-1}*a)*e=(a^{-1}*a)*e'\implies e*e=e*e'\implies e=e' \quad \square$
 
-**Proof** $(5)$ - For a fixed $a\in G$, $a*b$ maps to a unique $x$ for all $b \in G$.
-1. Assume that for a given $a\in G, \ ab=ac=x \in G\implies ab=ac\implies a^{-1}ab=a^{-1}ac\implies b=c \quad \square$
+##### Theorem - Operation Maps to Unique Elements
+For a fixed $a\in G$, $a*b$ maps to a unique $x$ for all $b \in G$.
+###### Proof
+Assume that for a given $a\in G, \ ab=ac=x \in G\implies ab=ac\implies a^{-1}ab=a^{-1}ac\implies b=c \quad \square$
 
-**Proof** $(3.3)$ - $(a^{-1})^{-1}=a$
-1. $(a^{-1})^{-1}*a^{-1}=e\implies(a^{-1})^{-1}*a^{-1}*a=e*a\implies (a^{-1})^{-1}=e \quad \square$
+##### Theorem - Inverse of an Inverse
+$(a^{-1})^{-1}=a$
+###### Proof
+$(a^{-1})^{-1}*a^{-1}=e\implies(a^{-1})^{-1}*a^{-1}*a=e*a\implies (a^{-1})^{-1}=e \quad \square$
 
 ***
 # Cayley Tables
@@ -74,7 +84,7 @@ $$
 When a group's elements are displayed in a Cayley Table:
 1. **All entries are $\in G$**
 2. **Every entry appears exactly once in each row and column** 
-	1. Trivial with $(5)$
+	1. Result of with [[Group#Theorem - Operation Maps to Unique Elements|Operations Unique Mapping]]
 3. $e$ must appear in every row and column and it's position is symmetric about the leading diagonal 
 	1. Since $e = a*a^{-1} = a^{-1}*a$ (and can only be formed from this operation), when $e$ is in location $(x, y)$ it has to be in $(y, x)$ as $x$ or $y$ are $a$ or $a^{-1}$ so $x*y = y*x$
 

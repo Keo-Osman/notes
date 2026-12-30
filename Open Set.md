@@ -26,7 +26,7 @@ Under a [[Topological Space]] $(X, \tau)$ a set $U \subseteq X$ is said to be op
 The union of any number of open sets (finite or infinite) is itself open.
 Let $A_{i} \subseteq M$ be open $\forall i \in I$. Then $\bigcup_{i \in I} A_{i}$ is open
 
-##### Proof
+###### Proof
 For any $x \in \bigcup_{i \in I} A_{i}$, by definition of the union, $\exists j \in I$ such that $x \in A_{j}$. 
 Since $A_{j}$ is open $\exists\varepsilon > 0$ such that $B(x, \varepsilon) \subseteq A_{j}$ and by properties of the union $A_{j} \subseteq \bigcup_{i \in I} A_{i}$ hence $B(x, \varepsilon) \subseteq \bigcup_{i \in I} A_{i}$ which is our definition of open $\quad \square$.
 
@@ -35,7 +35,7 @@ Since $A_{j}$ is open $\exists\varepsilon > 0$ such that $B(x, \varepsilon) \sub
 The intersection of any finite number of open sets is itself open.
 Let $A_{1},A_{2},\dots ,A_{N}$ be a collection of $N \in \mathbb{N}$ open sets, then $\bigcap_{i = 1}^{N}A_{i}$ is open.
 
-##### Proof
+###### Proof
 Let $x \in \bigcap_{i = 1}^{N}A_{i}$ then we must have that $x$ is in all the sets that is $x \in A_{i}$ for all $i = 1, 2, \dots, n$. Since each $A_{i}$ is open every single one of the must have some $\varepsilon_{i} > 0 \text{ s.t } B(x, \varepsilon_{i}) \subseteq A_{i}$. 
 
 Therefore we have finitely many balls centred at $x$. Then we take the minimum of these

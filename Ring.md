@@ -25,21 +25,21 @@ A ring ***CAN*** have zero divisors.
 ## Identity Uniqueness
 ##### Theorem - Unique Additive Identity
 Let $R$ be a ring, then the additive identity $0$ is unique
-##### Proof
+###### Proof
 As $(R, +)$ is a group we see by [[Group#Corollary Proofs]] the identity $0$ must be unique.
 ##### Theorem - Unique Multiplicative Identity
 Let $R$ be a ring with identity, then the multiplicative inverse $1$ is unique
-##### Proof
+###### Proof
 Suppose that $a, b \in R$ are both identities then we must have that $ab = a$ and $ab = b$ thus $a = b$.
 ## Key Operation Properties
-##### Theorem
+##### Theorem - Ring Properties
 Let $R$ be a ring. If $a, b \in R$ then:
 1. $0a = a0 = 0$
 2. $(-a)b = a(-b) = -(ab)$
 3. $(-a)(-b) = ab$
 
 Further if $R$ has identity then $(-1)a = -a, \ \forall a \in R$
-##### Proof
+###### Proof
 For (1) we have $0 = 0 + 0$ hence $0a = (0 + 0)a = 0a + 0a$. Adding $-0a$ to both sides $0 = 0a$. For $a0 = 0$ change to order of multiplication.
 
 For (2) we have $ab + (-a)b = (a + (-a))b = 0b = 0$ since $ab + x = 0 \implies x = (-ab)$ we conclude that $(-a)b = -(ab)$. The proof for $a(-b) = -(ab)$ is similar.
@@ -65,14 +65,28 @@ $$
 $$
 R \oplus S \text{ is a ring with identity} \iff \text{Both } R \text{ and } \text{S} \text{ have identity}
 $$
-##### Proof
+###### Proof
 ...
-##### Remark - Transferring Properties with Direct Sum
+###### Remark - Transferring Properties with Direct Sum
 It is often the case with a direct sum that if both $R$ and $S$ have some property then $R \oplus S$ does because the operations on each element of the pair are "independent" of each other so the don't interfere. Although this is not always true for example $R, S$ being [[Field|Fields]] doesn't imply $R \oplus S$ is.
 ## Direct Sum of Commutative Rings
 ##### Theorem - Direct Sum of Commutative Rings
 $$
 R \oplus S \text{ is a commutative ring} \iff \text{Both } R \text{ and } \text{S} \text{ are commutative}
 $$
-##### Proof
+###### Proof
 ...
+***
+# Subrings
+Let $R$ be a ring then a subset $S \subseteq R$ is said to be a ***subring*** if it is a ring under the same addition and multiplication as $R$.
+## Centre of a Ring
+The centre of ring $R$, denoted $Z(R)$, is the set of all elements in $R$ that commute with everything in $R$. That is 
+$$
+Z(R) := \{ z \in R \ | \ az = za, \ \forall a \in R \}
+$$
+##### Theorem - The Centre of a Ring is a Subring
+The centre of any ring $R$ is a subring of $R$. For example  
+###### Proof
+...
+## Unital Subring
+A subring $S$ is said to be a ***unital*** subring if $1 \in S$.
