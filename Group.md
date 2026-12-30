@@ -63,6 +63,7 @@ Assume that for a given $a\in G, \ ab=ac=x \in G\implies ab=ac\implies a^{-1}ab=
 
 ##### Theorem - Inverse of an Inverse
 $(a^{-1})^{-1}=a$
+
 ###### Proof
 $(a^{-1})^{-1}*a^{-1}=e\implies(a^{-1})^{-1}*a^{-1}*a=e*a\implies (a^{-1})^{-1}=e \quad \square$
 
