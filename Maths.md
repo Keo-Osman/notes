@@ -7,7 +7,7 @@ tags:
 2. [[Group]]
 3. [[Ring]]
 # Algebra (Elementary)
-1. **[[Functions]]**
+1. **[[Function]]**
 	1. [[Concavity]]
 	2. [[Exponential Functions]]
 	3. [[Function Growth Rates]]

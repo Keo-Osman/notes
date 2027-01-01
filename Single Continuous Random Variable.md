@@ -7,7 +7,7 @@ tags:
 A continuous random variable is a random variable $X$ which can take any real value in an interval. For continuous random variables $\mathbb{P}(X=x) = 0 , \forall x \in \mathbb{R}$. Instead probabilities are defined over an interval e.g. for $a<b \in \mathbb{R}$ we consider $\mathbb{P}(a\leq x\leq b)$.
 
 # PDF (Probability Density Function)
-In order to do this we have a ***probability density*** [[Functions|Function]] $f_{X}(x)$ which satisfies
+In order to do this we have a ***probability density*** [[Function|Function]] $f_{X}(x)$ which satisfies
 1. $f_{X}(x) \geq 0$
 2. $\int_{a}^{b}f_{X}(x)dx = \mathbb{P}(a\leq x \leq b)$
 3. $\int_{-\infty}^{\infty}f_{X}(x)dx = \mathbb{P}(-\infty\leq x \leq \infty) = 1$ *as total probability sums to $1$*

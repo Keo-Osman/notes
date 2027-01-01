@@ -3,7 +3,7 @@ tags:
   - maths/number-theory
 ---
 # Definition
-An ***arithmetic*** [[Functions|Function]] (also called a *number-theoretic function*) is any function $f  :  \mathbb{N} \rightarrow \mathbb{C}$  
+An ***arithmetic*** [[Function|Function]] (also called a *number-theoretic function*) is any function $f  :  \mathbb{N} \rightarrow \mathbb{C}$  
 ***
 # Multiplicative Functions
 An arithmetic function is called ***multiplicative*** if 

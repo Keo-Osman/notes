@@ -3,7 +3,7 @@ tags:
   - maths/algebra
 ---
 # Definition
-A [[Functions|Funciton]] $f$ is ***concave-(down)*** on $I$ if $\forall x_{1},x_{2}\in I$ the chord between $x_{1},x_{2}$ lies below $f$.
+A [[Function|Funciton]] $f$ is ***concave-(down)*** on $I$ if $\forall x_{1},x_{2}\in I$ the chord between $x_{1},x_{2}$ lies below $f$.
 This leads to the formal definition $$\forall x_{1},x_{2}\in I, 0\leq\lambda\leq 1 \quad f(\lambda x_{1}+(1-\lambda)x_{2})\geq \lambda f(x_{1})+(1-\lambda)f(x_{2})$$
 **Derivation**
 1. First we construct the line between $x_{1},x_{2}$ getting $\displaystyle y=\frac{f(x_{2})-f(x_{1})}{x_{2}-x_{1}}(x-x_{1})+f(x_{1})$.

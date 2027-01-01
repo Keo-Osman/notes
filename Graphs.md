@@ -25,7 +25,7 @@ We can represent graphs as [[Matrices]] $M$. If $A,B$ are connectected then then
 # Isomorphism
 2 (simple) graphs are isomorphic if they have the same structure e.g. same number of vertices connected in the same way.
 Rigorously two graphs $G=(V_{G},E_{G}), \ H=(V_{H}, E_{H})$ are isomorphic if there exists a function $f:V_{G}\to V_{H}$ called a graph isomorphism that satisfy the following properties
-1. $f$ is [[Functions#Bijective|Bijective]]
+1. $f$ is [[Function#Bijective|Bijective]]
 2. $(u,v)\in E_{G} \Leftrightarrow (f(u),f(v))\in E_{H} \quad\forall u,v \in V_{G}$
 ***
 # Subgraphs

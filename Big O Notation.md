@@ -3,7 +3,7 @@ tags:
   - Maths
 ---
 # Idea
-The idea behind big O notation is to compare *growth rates* and *asymptotic* behaviour of [[Functions]]. This is done by comparing the behaviour of one function to another often the comparison function will be much simpler than the original.
+The idea behind big O notation is to compare *growth rates* and *asymptotic* behaviour of [[Function]]. This is done by comparing the behaviour of one function to another often the comparison function will be much simpler than the original.
 
 It is often used to compare how functions behave as their input tends to $\infty$. 
 

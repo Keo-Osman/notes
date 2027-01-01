@@ -3,7 +3,7 @@ tags:
   - maths/trigonometry
 ---
 # Definitions
-Hyperbolic functions are functions with similar properties to [[Trigonometric Functions]] but are defined in terms of exponentials. They are derived from $e^{x}$ by splitting into [[Functions#Constructing Even and Odd Functions|even and odd functions]]. With 
+Hyperbolic functions are functions with similar properties to [[Trigonometric Functions]] but are defined in terms of exponentials. They are derived from $e^{x}$ by splitting into [[Function#Constructing Even and Odd Functions|even and odd functions]]. With 
 $$
 e^{x}_{\text{even}}=\cosh (x)=\frac{e^{x}+e^{-x}}{2} \quad e^{x}_{\text{odd}}=\sinh(x)= \frac{e^{x}-e^{-x}}{2}
 $$

@@ -3,8 +3,8 @@ tags:
   - maths/algebra
 ---
 # Weighted F-Mean (Mean in an Arbitrary Function)
-Given any function $f:I\to \mathbb{R}$ which is both [[Continuity|Continuous]] and [[Functions#Injective|Injective]] *(So that $f^{-1}$ is well defined)*, The *f-mean* of $x_{1},x_{2},\dots ,x_{n} \in I$ with weights $w_{1},w_{2},\dots ,w_{n} \in \mathbb{R}^{+}$ is defined as $$M_{f}(x_{1},x_{2},\dots ,x_{n})=f^{-1}\left( \frac{\sum w_{i}f(x_{i})}{\sum w_{i}} \right)$$
-Since $f$ is both [[Continuity|Continuous]] and [[Functions#Injective|Injective]] it follows that $f$ is strictly *monotonic* so it follows that $x_{min} \leq \text{f-mean} \leq x_{max}$.
+Given any function $f:I\to \mathbb{R}$ which is both [[Continuity|Continuous]] and [[Function#Injective|Injective]] *(So that $f^{-1}$ is well defined)*, The *f-mean* of $x_{1},x_{2},\dots ,x_{n} \in I$ with weights $w_{1},w_{2},\dots ,w_{n} \in \mathbb{R}^{+}$ is defined as $$M_{f}(x_{1},x_{2},\dots ,x_{n})=f^{-1}\left( \frac{\sum w_{i}f(x_{i})}{\sum w_{i}} \right)$$
+Since $f$ is both [[Continuity|Continuous]] and [[Function#Injective|Injective]] it follows that $f$ is strictly *monotonic* so it follows that $x_{min} \leq \text{f-mean} \leq x_{max}$.
 
 
 # Weighted Power Mean
